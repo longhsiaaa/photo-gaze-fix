@@ -91,12 +91,12 @@ Cấu trúc `composite_config.json`:
     "edit": "C:/.../edit_p2.jpg",
     "mode": "eye-only",
     "eyes": [[128, 113, 15, 9], [161, 116, 15, 9]],
-    "feather": 3.5,
+    "feather": 2.0,
     "soften": 0.0
   }
 }
 ```
-- Trong `eye-only`: mỗi phần tử trong `eyes` là `[cx, cy, rx, ry]` theo tọa độ ảnh crop gốc (`orig_<id>.png`).
+- Trong `eye-only`: mỗi phần tử trong `eyes` là `[cx, cy, rx, ry]` theo tọa độ ảnh crop gốc (`orig_<id>.png`). **Nên đặt `soften: 0.0` và `feather: 2.0`** để tránh làm nhòe biên đồng tử (đặc biệt với người đeo kính hoặc có tròng mắt sáng màu).
 - Trong `head-turn`: `head_ellipse` là `[x0, y0, x1, y1]`, `neck_polygon` là danh sách đỉnh `[x, y]`, `skin_box` là `[x0, y0, x1, y1]` vùng da mặt trung tâm dùng để cân màu an toàn không bị ám màu tường.
 
 ### Bước 5: Kiểm định thị giác bắt buộc (Visual QA Gate) & bàn giao
